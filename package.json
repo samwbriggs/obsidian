@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Packages for running GruntJS tasks for better developer experience when building or contributing to Primary for Obsidian. Primary is an intricate, polished, comfy color palette for various apps.",
   "author": "Cecilia May",
-  "license": "MIT",
+  "license": "GPL-3.0-only",
   "dependencies": {
     "dotenv": "^16.4.5",
     "onchange": "^7.1.0",
